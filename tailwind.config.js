@@ -1,0 +1,40 @@
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        'bg-primary': '#0F1117',
+        'bg-secondary': '#1A1D27',
+        'bg-tertiary': '#232733',
+        'bg-card': '#1E2230',
+        'border-subtle': '#2A2E3A',
+        'border-light': '#363A48',
+        'text-primary': '#F1F1F6',
+        'text-secondary': '#B0B3C1',
+        'text-muted': '#7A7D8E',
+        'text-hint': '#565966',
+        'accent': '#FF6B35',
+        'accent-hover': '#E55A2B',
+        'accent-muted': 'rgba(255, 107, 53, 0.12)',
+        'status-success': '#4CAF50',
+        'status-error': '#EF5350',
+        'status-warning': '#FFA726',
+      },
+      fontFamily: {
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        mono: ['JetBrains Mono', 'Fira Code', 'monospace'],
+      },
+      fontSize: {
+        'h1': ['1.5rem', { lineHeight: '2rem', fontWeight: '700' }],
+        'h2': ['1.25rem', { lineHeight: '1.75rem', fontWeight: '600' }],
+        'h3': ['1.125rem', { lineHeight: '1.5rem', fontWeight: '600' }],
+        'title': ['1rem', { lineHeight: '1.5rem', fontWeight: '600' }],
+        'body': ['0.9375rem', { lineHeight: '1.375rem' }],
+        'body-sm': ['0.875rem', { lineHeight: '1.25rem' }],
+        'caption': ['0.75rem', { lineHeight: '1rem' }],
+        'label': ['0.6875rem', { lineHeight: '0.875rem' }],
+      },
+    },
+  },
+  plugins: [],
+}

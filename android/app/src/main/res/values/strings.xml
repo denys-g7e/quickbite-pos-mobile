@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">QuickBitePOS</string>
+    <string name="title_activity_main">QuickBitePOS</string>
+    <string name="package_name">com.quickbite.pos.mobile</string>
+    <string name="custom_url_scheme">com.quickbite.pos.mobile</string>
+</resources>
